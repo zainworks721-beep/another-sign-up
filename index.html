@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>login & signup</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- left -->
+    <div class="left-panel">
+      <div class="image-box">
+        <img src="Rectangle 20.png" alt="">
+      </div>
+
+      <div class="slider-dots">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <!-- right -->
+    <div class="right-panel">
+
+      <div class="logo">
+        <span><img src="Screenshot 2026-05-12 220859.png" alt="" class="logo"></span>
+      </div>
+
+      <div class="content">
+        <h1>Sign up</h1>
+        <p>Let's get you all set up so you can access your personal account.</p>
+
+        <form id="signup">
+
+          <div class="row">
+            <div class="input-group">
+              <label for="firstName">First Name</label>
+              <input type="text"  id="firstName">
+              <p class="err" id="firstNameErr"></p>
+            </div>
+
+            <div class="input-group">
+              <label for="lastName">Last Name</label>
+              <input type="text"  id="lastName">
+               <p class="err" id="lastNameErr"></p>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="input-group">
+              <label for="email">Email</label>
+              <input type="email"  id="email">
+              <p class="err" id="emailErr"></p>
+            </div>
+
+            <div class="input-group">
+              <label for="number">Phone Number</label>
+              <input type="number"  id="number">
+              <p class="err" id="numberErr"></p>
+            </div>
+          </div>
+
+          <div class="input-group password-box">
+            <label for="password"">Password</label>
+            <input type="password"  id="password">
+            <span id="btn1" onclick="togglePass('password' , 'btn1')"> <i class="fa-solid fa-eye-slash"></i> </span>
+            <p class="err" id="PassErr"></p>
+          </div>
+
+          <div class="input-group password-box">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password"  id="confirmPassword">
+             <span id="btn2" onclick="togglePass('confirmPassword' , 'btn2')"> <i class="fa-solid fa-eye-slash"></i> </span>
+            <p class="err" id="lastPassErr"></p>
+          </div>
+
+          <div class="check">
+            <input type="checkbox">
+            <span>I agree to all the <a href="#">Terms</a> and <a href="#">Privacy Policies</a></span>
+          </div>
+
+          <button>Create account</button>
+
+          <div class="login-link">
+            Already have an account? <a href="login.html">Login</a>
+          </div>
+
+          <div class="divider">
+            <span>Or Sign up with</span>
+          </div>
+
+          <div class="social">
+            <div><i class="fa-brands fa-facebook-f"></i></div>
+            <div><i class="fa-brands fa-google"></i></div>
+            <div><i class="fa-brands fa-apple"></i></div>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+
+      <div id="toast" class="toast">
+  <span id="changeText">Login successfully</span>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+
+</html>
